@@ -85,7 +85,7 @@ export const GUIDE = [
     },
     {
         title: "Pick your colours",
-        text: "The flag in the top right corner dresses the sound system in another flag. This browser remembers the choice.",
+        text: "The flag in the top right corner dresses the sound system in another flag. Green and Gold is the default. This browser remembers the choice.",
         show: "#theme",
         try: [
             "theme jamaica",

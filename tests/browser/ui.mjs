@@ -85,6 +85,10 @@ await withPage("/", async (page) => {
     const first = await send("Page.captureScreenshot", { format: "png" });
     writeFileSync(join(outDir, "first-screen.png"), Buffer.from(first.data, "base64"));
     check("loads without errors", page.errors.length === 0, page.errors);
+    check(
+        "the default theme is green and gold",
+        (await evaluate("document.documentElement.dataset.theme")) === "green-gold",
+    );
     check("draws 7 drum rows of 16 steps", (await evaluate("document.querySelectorAll('.cell').length")) === 112);
     check(
         "draws the bass and lead rows",
