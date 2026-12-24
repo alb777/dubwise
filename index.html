@@ -8,15 +8,15 @@
             name="description"
             content="A dub sound system in your browser. Describe a riddim in your own words and it plays. No samples, no install, works offline."
         />
-        <meta name="theme-color" content="#141210" />
+        <meta name="theme-color" content="#0d1a0d" />
         <link rel="manifest" href="manifest.webmanifest" />
         <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
         <link rel="stylesheet" href="styles.css" />
         <script>
-            // The saved theme, set before the first paint so the page never flashes the default colours.
+            // The saved theme, or the green and gold default, set before the first paint so the page never flashes the dub colours.
             try {
                 const theme = localStorage.getItem("dubwise-theme");
-                if (theme) document.documentElement.dataset.theme = theme;
+                document.documentElement.dataset.theme = theme || "green-gold";
             } catch {}
         </script>
     </head>

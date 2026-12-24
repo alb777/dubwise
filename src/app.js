@@ -1394,7 +1394,7 @@ for (const type of ["pointerup", "pointercancel"]) {
 document.addEventListener("keyup", (event) => computerKey(event, false));
 window.addEventListener("blur", releaseKeys);
 const savedTheme = document.documentElement.dataset.theme;
-setTheme(isTheme(savedTheme) ? savedTheme : "dub", false);
+setTheme(isTheme(savedTheme) ? savedTheme : "green-gold", false);
 ui.theme.addEventListener("click", () => showThemeMenu(!themeMenuOpen()));
 ui.themeMenu.addEventListener("keydown", (event) => {
     const items = [...ui.themeMenu.querySelectorAll("button")];

@@ -18,7 +18,7 @@ export const EFFECTS = /** @type {const} */ ([
     "tape-stop",
     "pull-up",
 ]);
-/** Colour themes and their names. Each one is a [data-theme] block in styles.css; dub is the default. */
+/** Colour themes and their names. Each one is a [data-theme] block in styles.css; green-gold is the default. */
 export const THEMES = /** @type {const} */ ({
     dub: "dub",
     jamaica: "Jamaica",
